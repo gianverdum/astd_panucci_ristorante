@@ -16,9 +16,13 @@ final String itemDescription;
       elevation: 0,
       child: Column(
         children: <Widget>[
-          Image(
-            image: AssetImage(imageURI),
-            fit: BoxFit.cover,
+          SizedBox(
+            width: double.infinity,
+            height: 120,
+            child: Image(
+              image: AssetImage(imageURI),
+              fit: BoxFit.cover,
+            ),
           ),
           Padding(
             padding: const EdgeInsets.all(16.0),

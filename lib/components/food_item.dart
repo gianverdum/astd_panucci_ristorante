@@ -26,9 +26,13 @@ const FoodItem({ Key? key, required this.itemTitle, required this.itemPrice, req
                 ],
               ),
             ),
-            Image(
-              image: AssetImage(imageURI),
-              fit: BoxFit.cover,
+            SizedBox(
+              width: 80,
+              height: 80,
+              child: Image(
+                image: AssetImage(imageURI),
+                fit: BoxFit.cover,
+              ),
             ),
           ],
         ),
